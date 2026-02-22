@@ -1,5 +1,6 @@
 import React from 'react';
 import { Heart, Menu, X } from 'lucide-react';
+import { Link } from 'react-router-dom';
 
 const Header: React.FC = () => {
   const [isMenuOpen, setIsMenuOpen] = React.useState(false);
@@ -57,12 +58,12 @@ const Header: React.FC = () => {
             >
               Impact
             </button>
-            <button
-              onClick={() => scrollToSection('contact')}
+            <Link
+              to="/login"
               className="bg-green-600 hover:bg-green-700 text-white px-6 py-2 rounded-full font-medium transition-colors"
             >
-              Join Us
-            </button>
+              Login
+            </Link>
           </nav>
 
           {/* Mobile Menu Button */}
@@ -108,12 +109,12 @@ const Header: React.FC = () => {
               >
                 Impact
               </button>
-              <button
-                onClick={() => scrollToSection('contact')}
+              <Link
+                to="/login"
                 className="text-left bg-green-600 hover:bg-green-700 text-white px-6 py-2 rounded-full font-medium transition-colors w-fit"
               >
-                Join Us
-              </button>
+                Login
+              </Link>
             </div>
           </nav>
         )}
